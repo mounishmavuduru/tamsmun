@@ -377,7 +377,7 @@
     <div class="wrap">
       <div class="side">
         <h2 id="letterTitle">Letter from the Secretary General</h2>
-        <p class="from">Fall 2026</p>
+        <p class="from">Aditi Gokhale, Secretary General<br>Fall 2026</p>
       </div>
       <div class="prose">
         <p class="salute">Dear delegates and advisors,</p>
@@ -387,8 +387,8 @@
         <p>Whether this is your first conference or your fifteenth, we have built a committee for you. Background guides for all four committees are posted below, along with the delegate handbook, and we will keep this page current as details are confirmed.</p>
         <p>We look forward to seeing you in Denton this October.</p>
         <div class="sig">
-          <span class="name" id="sigName">Secretary General</span>
-          <span class="role" id="sigRole">TAMS Model United Nations, Fall 2026</span>
+          <span class="name" id="sigName">Aditi Gokhale</span>
+          <span class="role" id="sigRole">Secretary General for TAMS Model United Nations</span>
         </div>
       </div>
     </div>
@@ -588,7 +588,7 @@
     heroImage: "",           // URL or data URI of the hero background photo
     contactEmail: "",        // the Secretariat's email address
     instagram: "",           // Instagram handle without the @
-    secretaryGeneral: "",    // name that signs the letter
+    secretaryGeneral: "Aditi Gokhale",    // name that signs the letter
     registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfgqKZeWleqTinuRdI2VsJBYaRxFDxkmL_gmRRsfotgVleurQ/viewform",
     chairUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeCdo8BQ9D4qr7_x2YG8FjBLdrz07A_XUfEVE7pmO4eTv5Lhw/viewform"
   };
@@ -605,7 +605,7 @@
 
     if (CONFIG.secretaryGeneral) {
       $("sigName").textContent = CONFIG.secretaryGeneral;
-      $("sigRole").textContent = "Secretary General, TAMS Model United Nations, Fall 2026";
+      $("sigRole").textContent = "Secretary General for TAMS Model United Nations";
     }
 
     var regOpen = !!CONFIG.registrationUrl, chairOpen = !!CONFIG.chairUrl;
